@@ -1,0 +1,61 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter / testing / linters / coverage
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Temporary browser profiles, caches, and training scratch
+_edge_tmp_profile/
+**/_edge_tmp_profile/
+.temp_edge_profile*/
+.temp*/
+.cache/
+catboost_info/
+
+# Heavy binary model weights and serialized dataset blobs
+*.safetensors
+*.arrow
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.h5
+
+# Heavy VisDrone raw dataset and prepared/evaluation blobs (> 50 MB)
+dataset/raw/
+artifacts/data/prepared/
+artifacts/evaluation/**/predictions.json

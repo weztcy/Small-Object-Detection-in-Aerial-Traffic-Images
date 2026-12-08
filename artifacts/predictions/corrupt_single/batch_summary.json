@@ -1,0 +1,14 @@
+{
+  "inference_mode": "tile_640_ov20_nms50",
+  "total_inputs": 1,
+  "succeeded": 0,
+  "failed": 1,
+  "files": [
+    {
+      "input": "outputs/artifacts/predictions/_test_mixed_input/corrupt_02.jpg",
+      "status": "error_corrupt_image",
+      "error": "Unable to decode image: outputs/artifacts/predictions/_test_mixed_input/corrupt_02.jpg",
+      "json_output": null
+    }
+  ]
+}

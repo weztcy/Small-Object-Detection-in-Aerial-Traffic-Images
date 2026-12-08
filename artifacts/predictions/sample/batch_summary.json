@@ -1,0 +1,17 @@
+{
+  "inference_mode": "tile_640_ov20_nms50",
+  "total_inputs": 1,
+  "succeeded": 1,
+  "failed": 0,
+  "files": [
+    {
+      "input": "dataset/raw/VisDrone2019-DET-val/VisDrone2019-DET-val/images/0000001_02999_d_0000005.jpg",
+      "status": "ok",
+      "error": "",
+      "count": 110,
+      "json_output": "outputs/artifacts/predictions/sample/0000001_02999_d_0000005_predictions.json",
+      "eval_txt_output": "outputs/artifacts/predictions/sample/0000001_02999_d_0000005_eval.txt",
+      "overlay_output": "outputs/artifacts/predictions/sample/0000001_02999_d_0000005_overlay.png"
+    }
+  ]
+}

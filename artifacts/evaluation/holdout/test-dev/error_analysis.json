@@ -1,0 +1,69 @@
+{
+  "small_object_fn_full_image": 36458,
+  "small_object_fn_tiled": 27752,
+  "heavy_occlusion_fn_full_image": 5583,
+  "heavy_occlusion_fn_tiled": 4778,
+  "tiled_same_class_high_overlap_pairs_iou40": 2460,
+  "top_class_confusions_tiled": [
+    [
+      "car -> van",
+      2822
+    ],
+    [
+      "van -> car",
+      2687
+    ],
+    [
+      "pedestrian -> people",
+      491
+    ],
+    [
+      "car -> truck",
+      458
+    ],
+    [
+      "bus -> truck",
+      436
+    ],
+    [
+      "people -> pedestrian",
+      408
+    ],
+    [
+      "motor -> bicycle",
+      371
+    ],
+    [
+      "bicycle -> motor",
+      320
+    ],
+    [
+      "van -> truck",
+      317
+    ],
+    [
+      "truck -> bus",
+      259
+    ],
+    [
+      "pedestrian -> motor",
+      246
+    ],
+    [
+      "van -> bus",
+      239
+    ],
+    [
+      "car -> bus",
+      219
+    ],
+    [
+      "truck -> van",
+      210
+    ],
+    [
+      "truck -> car",
+      205
+    ]
+  ]
+}

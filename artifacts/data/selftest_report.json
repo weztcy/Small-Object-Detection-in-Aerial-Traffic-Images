@@ -1,0 +1,17 @@
+{
+  "conversion_test": {
+    "passed": true,
+    "tested_image_id": "val__0000001_02999_d_0000005",
+    "valid_boxes": 127,
+    "ignored_regions": 1,
+    "max_roundtrip_coord_error_px": 0.00128
+  },
+  "evaluator_test": {
+    "passed": true,
+    "tp": 2,
+    "fp": 1,
+    "ignored_preds": 1,
+    "car_ap_50": 1.0,
+    "pedestrian_ap_50": 1.0
+  }
+}

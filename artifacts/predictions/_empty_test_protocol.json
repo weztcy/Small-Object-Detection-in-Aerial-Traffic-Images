@@ -1,0 +1,106 @@
+{
+  "protocol_version": "1.0",
+  "created_at_utc": "2026-12-05T10:28:36.406039+00:00",
+  "seed": 42,
+  "splits_csv_path": "outputs/artifacts/data/splits.csv",
+  "splits_csv_sha256": "c209fb47741408b88fc6ed963ad24ae6fa48427eb71f7084184d130308905407",
+  "run_id": "baseline-01",
+  "checkpoint_path": "outputs/artifacts/runs/baseline-01/weights/best.pt",
+  "checkpoint_sha256": "ad71a6c89a15caf25fba5117ef88416486482a81c12bd3f664e2fae51f27b193",
+  "validation_split": "val",
+  "holdout_split": "test-dev",
+  "evaluator": {
+    "name": "visdrone_det_compatible",
+    "iou_thresholds": [
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95
+    ],
+    "ap50_iou": 0.5,
+    "ignore_region_iof_threshold": 0.5,
+    "max_detections_per_image": 500,
+    "operating_point_iou": 0.5,
+    "ap_eval_conf_threshold": 0.001
+  },
+  "selection_criteria": {
+    "primary_metric": "small_object_recall",
+    "tie_breakers": [
+      "ap_50_95",
+      "latency_median_ms_asc"
+    ]
+  },
+  "full_image": {
+    "imgsz": 640,
+    "conf_op": 0.9999,
+    "nms_iou": 0.6,
+    "max_det": 500
+  },
+  "selected_tiling": {
+    "name": "tile_640_ov20_nms50",
+    "tile_size": 640,
+    "overlap": 0.2,
+    "imgsz": 640,
+    "conf_op": 0.9999,
+    "tile_nms_iou": 0.6,
+    "merge_nms_iou": 0.5,
+    "max_det": 500
+  },
+  "recommended_mode": "tiled",
+  "validation_candidates": [
+    {
+      "candidate": "full_image",
+      "mode": "full_image",
+      "ap_50_95": 0.204036,
+      "ap_50": 0.351446,
+      "overall_recall": 0.47607,
+      "small_object_recall": 0.344233,
+      "latency_median_ms": 11.678
+    },
+    {
+      "candidate": "tile_640_ov20_nms50",
+      "mode": "tiled",
+      "ap_50_95": 0.246891,
+      "ap_50": 0.431175,
+      "overall_recall": 0.603112,
+      "small_object_recall": 0.513528,
+      "latency_median_ms": 15.213
+    },
+    {
+      "candidate": "tile_640_ov25_nms45",
+      "mode": "tiled",
+      "ap_50_95": 0.246148,
+      "ap_50": 0.431887,
+      "overall_recall": 0.60208,
+      "small_object_recall": 0.5127,
+      "latency_median_ms": 16.602
+    },
+    {
+      "candidate": "tile_512_ov25_nms50",
+      "mode": "tiled",
+      "ap_50_95": 0.237515,
+      "ap_50": 0.422702,
+      "overall_recall": 0.598596,
+      "small_object_recall": 0.512135,
+      "latency_median_ms": 19.441
+    }
+  ],
+  "class_names_official": {
+    "1": "pedestrian",
+    "2": "people",
+    "3": "bicycle",
+    "4": "car",
+    "5": "van",
+    "6": "truck",
+    "7": "tricycle",
+    "8": "awning-tricycle",
+    "9": "bus",
+    "10": "motor"
+  }
+}

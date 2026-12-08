@@ -1,0 +1,5 @@
+candidate,mode,ap_50_95,ap_50,overall_recall,small_object_recall,latency_median_ms
+full_image,full_image,0.204036,0.351446,0.47607,0.344233,11.678
+tile_640_ov20_nms50,tiled,0.246891,0.431175,0.603112,0.513528,15.213
+tile_640_ov25_nms45,tiled,0.246148,0.431887,0.60208,0.5127,16.602
+tile_512_ov25_nms50,tiled,0.237515,0.422702,0.598596,0.512135,19.441

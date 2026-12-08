@@ -1,0 +1,16 @@
+C:\Users\Dimas\Documents\ml_cv_projects\Small Object Detection in Aerial Traffic Images\outputs\artifacts\data\prepared\images\val\0000001_02999_d_0000005.jpg
+C:\Users\Dimas\Documents\ml_cv_projects\Small Object Detection in Aerial Traffic Images\outputs\artifacts\data\prepared\images\val\0000001_03499_d_0000006.jpg
+C:\Users\Dimas\Documents\ml_cv_projects\Small Object Detection in Aerial Traffic Images\outputs\artifacts\data\prepared\images\val\0000001_03999_d_0000007.jpg
+C:\Users\Dimas\Documents\ml_cv_projects\Small Object Detection in Aerial Traffic Images\outputs\artifacts\data\prepared\images\val\0000001_04527_d_0000008.jpg
+C:\Users\Dimas\Documents\ml_cv_projects\Small Object Detection in Aerial Traffic Images\outputs\artifacts\data\prepared\images\val\0000001_05249_d_0000009.jpg
+C:\Users\Dimas\Documents\ml_cv_projects\Small Object Detection in Aerial Traffic Images\outputs\artifacts\data\prepared\images\val\0000001_05499_d_0000010.jpg
+C:\Users\Dimas\Documents\ml_cv_projects\Small Object Detection in Aerial Traffic Images\outputs\artifacts\data\prepared\images\val\0000001_05999_d_0000011.jpg
+C:\Users\Dimas\Documents\ml_cv_projects\Small Object Detection in Aerial Traffic Images\outputs\artifacts\data\prepared\images\val\0000001_07999_d_0000012.jpg
+C:\Users\Dimas\Documents\ml_cv_projects\Small Object Detection in Aerial Traffic Images\outputs\artifacts\data\prepared\images\val\0000001_08414_d_0000013.jpg
+C:\Users\Dimas\Documents\ml_cv_projects\Small Object Detection in Aerial Traffic Images\outputs\artifacts\data\prepared\images\val\0000021_00000_d_0000001.jpg
+C:\Users\Dimas\Documents\ml_cv_projects\Small Object Detection in Aerial Traffic Images\outputs\artifacts\data\prepared\images\val\0000021_00500_d_0000002.jpg
+C:\Users\Dimas\Documents\ml_cv_projects\Small Object Detection in Aerial Traffic Images\outputs\artifacts\data\prepared\images\val\0000021_00800_d_0000003.jpg
+C:\Users\Dimas\Documents\ml_cv_projects\Small Object Detection in Aerial Traffic Images\outputs\artifacts\data\prepared\images\val\0000022_00000_d_0000004.jpg
+C:\Users\Dimas\Documents\ml_cv_projects\Small Object Detection in Aerial Traffic Images\outputs\artifacts\data\prepared\images\val\0000022_00500_d_0000005.jpg
+C:\Users\Dimas\Documents\ml_cv_projects\Small Object Detection in Aerial Traffic Images\outputs\artifacts\data\prepared\images\val\0000022_01036_d_0000006.jpg
+C:\Users\Dimas\Documents\ml_cv_projects\Small Object Detection in Aerial Traffic Images\outputs\artifacts\data\prepared\images\val\0000022_01251_d_0000007.jpg

@@ -1,0 +1,64 @@
+{
+  "seed": 42,
+  "splits_csv_path": "outputs/artifacts/data/splits.csv",
+  "splits_csv_sha256": "c209fb47741408b88fc6ed963ad24ae6fa48427eb71f7084184d130308905407",
+  "grouping_criteria": "Official VisDrone split preserved; sequence ID prefix (seq_<sequence_id>) recorded as group_id; cross-split exact SHA-256 duplicates touching holdout excluded from non-holdout.",
+  "ignore_region_training_policy": "exclude_from_yolo_labels",
+  "small_object_max_area_px2": 1024,
+  "class_mapping_official_to_yolo": {
+    "1": 0,
+    "2": 1,
+    "3": 2,
+    "4": 3,
+    "5": 4,
+    "6": 5,
+    "7": 6,
+    "8": 7,
+    "9": 8,
+    "10": 9
+  },
+  "class_names_official": {
+    "1": "pedestrian",
+    "2": "people",
+    "3": "bicycle",
+    "4": "car",
+    "5": "van",
+    "6": "truck",
+    "7": "tricycle",
+    "8": "awning-tricycle",
+    "9": "bus",
+    "10": "motor"
+  },
+  "image_link_modes": {
+    "symlink": 8629
+  },
+  "reconciliation": {
+    "train": {
+      "total_scanned": 6471,
+      "included_valid": 6471,
+      "excluded": 0,
+      "negative_images": 0,
+      "valid_boxes": 343204,
+      "small_boxes": 207524,
+      "ignored_regions": 8811
+    },
+    "val": {
+      "total_scanned": 548,
+      "included_valid": 548,
+      "excluded": 0,
+      "negative_images": 0,
+      "valid_boxes": 38759,
+      "small_boxes": 26575,
+      "ignored_regions": 1378
+    },
+    "test-dev": {
+      "total_scanned": 1610,
+      "included_valid": 1610,
+      "excluded": 0,
+      "negative_images": 0,
+      "valid_boxes": 75102,
+      "small_boxes": 50816,
+      "ignored_regions": 2180
+    }
+  }
+}

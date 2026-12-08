@@ -1,0 +1,129 @@
+project:
+  name: "Small Object Detection in Aerial Traffic Images"
+  seed: 42
+  root_dir: "."
+
+data:
+  splits:
+    train:
+      name: "train"
+      images: "dataset/raw/VisDrone2019-DET-train/VisDrone2019-DET-train/images"
+      annotations: "dataset/raw/VisDrone2019-DET-train/VisDrone2019-DET-train/annotations"
+      manifest: "dataset/manifests/VisDrone2019-DET-train.json"
+    val:
+      name: "val"
+      images: "dataset/raw/VisDrone2019-DET-val/VisDrone2019-DET-val/images"
+      annotations: "dataset/raw/VisDrone2019-DET-val/VisDrone2019-DET-val/annotations"
+      manifest: "dataset/manifests/VisDrone2019-DET-val.json"
+    test_dev:
+      name: "test-dev"
+      images: "dataset/raw/VisDrone2019-DET-test-dev/VisDrone2019-DET-test-dev/images"
+      annotations: "dataset/raw/VisDrone2019-DET-test-dev/VisDrone2019-DET-test-dev/annotations"
+      manifest: "dataset/manifests/VisDrone2019-DET-test-dev.json"
+  classes:
+    1: "pedestrian"
+    2: "people"
+    3: "bicycle"
+    4: "car"
+    5: "van"
+    6: "truck"
+    7: "tricycle"
+    8: "awning-tricycle"
+    9: "bus"
+    10: "motor"
+  ignore_region_category: 0
+  other_category: 11
+  ignore_region_training_policy: "exclude_from_yolo_labels"
+  small_object_max_area: 1024
+  occlusion_labels:
+    0: "no_occlusion"
+    1: "partial_occlusion"
+    2: "heavy_occlusion"
+  leakage:
+    dhash_threshold: 4
+    check_sequence_overlap: true
+    protect_holdout_split: "test-dev"
+
+artifacts:
+  data_dir: "outputs/artifacts/data"
+  prepared_dir: "outputs/artifacts/data/prepared"
+  runs_dir: "outputs/artifacts/runs"
+  evaluation_dir: "outputs/artifacts/evaluation"
+  predictions_dir: "outputs/artifacts/predictions"
+  visualizations_dir: "outputs/visualizations"
+
+experiments:
+  baseline:
+    architecture: "yolo11s"
+    weights: "yolo11s.pt"
+    weights_source: "Ultralytics official pretrained COCO weights (https://github.com/ultralytics/assets/releases)"
+    imgsz: 640
+    epochs: 30
+    smoke_epochs: 2
+    smoke_train_limit: 32
+    smoke_val_limit: 16
+    batch: 16
+    optimizer: "AdamW"
+    lr0: 0.001
+    lrf: 0.01
+    weight_decay: 0.0005
+    patience: 8
+    workers: 4
+    amp: true
+    mosaic: 1.0
+    mixup: 0.1
+    fliplr: 0.5
+    degrees: 0.0
+    translate: 0.1
+    scale: 0.5
+    hsv_h: 0.015
+    hsv_s: 0.7
+    hsv_v: 0.4
+
+evaluator:
+  name: "visdrone_det_compatible"
+  iou_thresholds: [0.50, 0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90, 0.95]
+  ap50_iou: 0.50
+  ignore_region_iof_threshold: 0.50
+  max_detections_per_image: 500
+  operating_point_iou: 0.50
+  ap_eval_conf_threshold: 0.001
+
+inference:
+  full_image:
+    imgsz: 640
+    conf_op: 0.25
+    nms_iou: 0.60
+    max_det: 500
+  tiling_candidates:
+    - name: "tile_640_ov20_nms50"
+      tile_size: 640
+      overlap: 0.20
+      imgsz: 640
+      conf_op: 0.25
+      tile_nms_iou: 0.60
+      merge_nms_iou: 0.50
+      max_det: 500
+    - name: "tile_640_ov25_nms45"
+      tile_size: 640
+      overlap: 0.25
+      imgsz: 640
+      conf_op: 0.25
+      tile_nms_iou: 0.60
+      merge_nms_iou: 0.45
+      max_det: 500
+    - name: "tile_512_ov25_nms50"
+      tile_size: 512
+      overlap: 0.25
+      imgsz: 512
+      conf_op: 0.25
+      tile_nms_iou: 0.60
+      merge_nms_iou: 0.50
+      max_det: 500
+  selection_criteria:
+    primary_metric: "small_object_recall"
+    tie_breakers: ["ap_50_95", "latency_median_ms_asc"]
+  latency_benchmark:
+    warmup_images: 5
+    benchmark_images: 100
+    half: false

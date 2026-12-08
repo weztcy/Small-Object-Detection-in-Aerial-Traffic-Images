@@ -1,0 +1,16 @@
+{
+  "input_path": "dataset/raw/VisDrone2019-DET-val/VisDrone2019-DET-val/images/0000001_02999_d_0000005.jpg",
+  "image_width": 1920,
+  "image_height": 1080,
+  "inference_mode": "tile_640_ov20_nms50",
+  "is_tiled": true,
+  "count": 0,
+  "timing_ms": {
+    "tiling_ms": 0.08,
+    "forward_ms": 767.138,
+    "merge_ms": 0.003,
+    "total_ms": 767.221,
+    "num_tiles": 8.0
+  },
+  "boxes": []
+}

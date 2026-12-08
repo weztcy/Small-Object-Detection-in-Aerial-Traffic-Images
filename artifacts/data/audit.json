@@ -1,0 +1,641 @@
+{
+  "project": "Small Object Detection in Aerial Traffic Images",
+  "seed": 42,
+  "system_inventory": {
+    "python_version": "3.13.16",
+    "python_executable": "/usr/bin/python3",
+    "os": "Linux 6.6.159+ (x86_64)",
+    "cpu_count_logical": 12,
+    "ram_total_gb": 167.05,
+    "ram_available_gb": 163.14,
+    "disk_free_gb": 231.85,
+    "disk_total_gb": 235.68,
+    "torch_version": "2.14.1+cu130",
+    "cuda_available": true,
+    "gpu_name": "NVIDIA A100-SXM4-80GB",
+    "gpu_vram_gb": 79.25,
+    "ultralytics_version": "8.4.227"
+  },
+  "small_object_threshold_px2": 1024,
+  "ignore_region_training_policy": "exclude_from_yolo_labels",
+  "splits": {
+    "train": {
+      "raw_image_files": 6471,
+      "raw_annotation_files": 6471,
+      "valid_images": 6471,
+      "corrupt_images": 0,
+      "negative_images": 0,
+      "manifest_files_checked": 12942,
+      "manifest_mismatches": 0,
+      "valid_target_boxes": 343204,
+      "ignored_region_boxes": 8811,
+      "other_category_boxes": 1532,
+      "score_zero_target_boxes": 0,
+      "small_objects_count": 207524,
+      "small_objects_pct": 60.47,
+      "box_density": {
+        "mean": 53.04,
+        "median": 42.0,
+        "min": 1,
+        "max": 902
+      },
+      "box_area_px2": {
+        "mean": 2448.41,
+        "median": 680.0,
+        "p10": 100.0,
+        "p90": 5673.0
+      },
+      "class_counts": {
+        "pedestrian": 79337,
+        "people": 27059,
+        "bicycle": 10480,
+        "car": 144866,
+        "van": 24956,
+        "truck": 12875,
+        "tricycle": 4812,
+        "awning-tricycle": 3246,
+        "bus": 5926,
+        "motor": 29647
+      },
+      "occlusion_counts": {
+        "0_no_occlusion": 167303,
+        "1_partial_occlusion": 142249,
+        "2_heavy_occlusion": 33652
+      },
+      "truncation_counts": {
+        "0_no_truncation": 329831,
+        "1_truncated": 13373
+      },
+      "top_resolutions": {
+        "1400x1050": 2498,
+        "1400x788": 1299,
+        "2000x1500": 772,
+        "1360x765": 743,
+        "1916x1078": 537,
+        "1920x1080": 339,
+        "960x540": 250,
+        "1398x1048": 30,
+        "1344x756": 1,
+        "1389x1042": 1
+      }
+    },
+    "val": {
+      "raw_image_files": 548,
+      "raw_annotation_files": 548,
+      "valid_images": 548,
+      "corrupt_images": 0,
+      "negative_images": 0,
+      "manifest_files_checked": 1096,
+      "manifest_mismatches": 0,
+      "valid_target_boxes": 38759,
+      "ignored_region_boxes": 1378,
+      "other_category_boxes": 32,
+      "score_zero_target_boxes": 0,
+      "small_objects_count": 26575,
+      "small_objects_pct": 68.56,
+      "box_density": {
+        "mean": 70.73,
+        "median": 65.0,
+        "min": 1,
+        "max": 317
+      },
+      "box_area_px2": {
+        "mean": 1512.14,
+        "median": 520.0,
+        "p10": 90.0,
+        "p90": 3408.0
+      },
+      "class_counts": {
+        "pedestrian": 8844,
+        "people": 5125,
+        "bicycle": 1287,
+        "car": 14064,
+        "van": 1975,
+        "truck": 750,
+        "tricycle": 1045,
+        "awning-tricycle": 532,
+        "bus": 251,
+        "motor": 4886
+      },
+      "occlusion_counts": {
+        "0_no_occlusion": 16810,
+        "1_partial_occlusion": 18863,
+        "2_heavy_occlusion": 3086
+      },
+      "truncation_counts": {
+        "0_no_truncation": 37287,
+        "1_truncated": 1472
+      },
+      "top_resolutions": {
+        "1360x765": 408,
+        "960x540": 121,
+        "1920x1080": 19
+      }
+    },
+    "test-dev": {
+      "raw_image_files": 1610,
+      "raw_annotation_files": 1610,
+      "valid_images": 1610,
+      "corrupt_images": 0,
+      "negative_images": 0,
+      "manifest_files_checked": 3220,
+      "manifest_mismatches": 0,
+      "valid_target_boxes": 75102,
+      "ignored_region_boxes": 2180,
+      "other_category_boxes": 265,
+      "score_zero_target_boxes": 0,
+      "small_objects_count": 50816,
+      "small_objects_pct": 67.66,
+      "box_density": {
+        "mean": 46.65,
+        "median": 36.0,
+        "min": 1,
+        "max": 461
+      },
+      "box_area_px2": {
+        "mean": 1686.76,
+        "median": 480.0,
+        "p10": 49.0,
+        "p90": 3975.0
+      },
+      "class_counts": {
+        "pedestrian": 21006,
+        "people": 6376,
+        "bicycle": 1302,
+        "car": 28074,
+        "van": 5771,
+        "truck": 2659,
+        "tricycle": 530,
+        "awning-tricycle": 599,
+        "bus": 2940,
+        "motor": 5845
+      },
+      "occlusion_counts": {
+        "0_no_occlusion": 42219,
+        "1_partial_occlusion": 25894,
+        "2_heavy_occlusion": 6989
+      },
+      "truncation_counts": {
+        "0_no_truncation": 71833,
+        "1_truncated": 3269
+      },
+      "top_resolutions": {
+        "1400x788": 933,
+        "1400x1050": 274,
+        "1360x765": 167,
+        "1916x1078": 151,
+        "960x540": 49,
+        "1920x1080": 36
+      }
+    }
+  },
+  "leakage_audit": {
+    "cross_split_exact_duplicates": [],
+    "cross_split_sequence_overlaps": [
+      {
+        "sequence_id": "0000072",
+        "splits": [
+          "train",
+          "val"
+        ],
+        "counts_per_split": {
+          "train": 13,
+          "val": 1
+        }
+      },
+      {
+        "sequence_id": "0000076",
+        "splits": [
+          "train",
+          "val"
+        ],
+        "counts_per_split": {
+          "train": 18,
+          "val": 1
+        }
+      },
+      {
+        "sequence_id": "0000165",
+        "splits": [
+          "train",
+          "val"
+        ],
+        "counts_per_split": {
+          "train": 23,
+          "val": 1
+        }
+      },
+      {
+        "sequence_id": "0000166",
+        "splits": [
+          "train",
+          "val"
+        ],
+        "counts_per_split": {
+          "train": 5,
+          "val": 1
+        }
+      },
+      {
+        "sequence_id": "0000196",
+        "splits": [
+          "train",
+          "val"
+        ],
+        "counts_per_split": {
+          "train": 10,
+          "val": 1
+        }
+      },
+      {
+        "sequence_id": "0000199",
+        "splits": [
+          "train",
+          "val"
+        ],
+        "counts_per_split": {
+          "train": 5,
+          "val": 1
+        }
+      },
+      {
+        "sequence_id": "0000220",
+        "splits": [
+          "train",
+          "val"
+        ],
+        "counts_per_split": {
+          "train": 14,
+          "val": 1
+        }
+      },
+      {
+        "sequence_id": "0000223",
+        "splits": [
+          "train",
+          "val"
+        ],
+        "counts_per_split": {
+          "train": 6,
+          "val": 1
+        }
+      },
+      {
+        "sequence_id": "0000237",
+        "splits": [
+          "train",
+          "val"
+        ],
+        "counts_per_split": {
+          "train": 1,
+          "val": 1
+        }
+      },
+      {
+        "sequence_id": "0000256",
+        "splits": [
+          "train",
+          "val"
+        ],
+        "counts_per_split": {
+          "train": 23,
+          "val": 2
+        }
+      },
+      {
+        "sequence_id": "0000263",
+        "splits": [
+          "train",
+          "val"
+        ],
+        "counts_per_split": {
+          "train": 11,
+          "val": 1
+        }
+      },
+      {
+        "sequence_id": "0000273",
+        "splits": [
+          "train",
+          "val"
+        ],
+        "counts_per_split": {
+          "train": 6,
+          "val": 1
+        }
+      },
+      {
+        "sequence_id": "0000290",
+        "splits": [
+          "train",
+          "val"
+        ],
+        "counts_per_split": {
+          "train": 16,
+          "val": 1
+        }
+      },
+      {
+        "sequence_id": "0000293",
+        "splits": [
+          "train",
+          "val"
+        ],
+        "counts_per_split": {
+          "train": 9,
+          "val": 1
+        }
+      },
+      {
+        "sequence_id": "0000300",
+        "splits": [
+          "train",
+          "val"
+        ],
+        "counts_per_split": {
+          "train": 12,
+          "val": 1
+        }
+      },
+      {
+        "sequence_id": "0000303",
+        "splits": [
+          "train",
+          "val"
+        ],
+        "counts_per_split": {
+          "train": 12,
+          "val": 1
+        }
+      },
+      {
+        "sequence_id": "0000308",
+        "splits": [
+          "train",
+          "val"
+        ],
+        "counts_per_split": {
+          "train": 11,
+          "val": 1
+        }
+      },
+      {
+        "sequence_id": "0000313",
+        "splits": [
+          "train",
+          "val"
+        ],
+        "counts_per_split": {
+          "train": 21,
+          "val": 3
+        }
+      },
+      {
+        "sequence_id": "0000315",
+        "splits": [
+          "train",
+          "val"
+        ],
+        "counts_per_split": {
+          "train": 8,
+          "val": 1
+        }
+      },
+      {
+        "sequence_id": "0000323",
+        "splits": [
+          "train",
+          "val"
+        ],
+        "counts_per_split": {
+          "train": 7,
+          "val": 1
+        }
+      },
+      {
+        "sequence_id": "0000342",
+        "splits": [
+          "train",
+          "val"
+        ],
+        "counts_per_split": {
+          "train": 26,
+          "val": 1
+        }
+      },
+      {
+        "sequence_id": "0000345",
+        "splits": [
+          "train",
+          "val"
+        ],
+        "counts_per_split": {
+          "train": 12,
+          "val": 1
+        }
+      },
+      {
+        "sequence_id": "0000348",
+        "splits": [
+          "train",
+          "val"
+        ],
+        "counts_per_split": {
+          "train": 22,
+          "val": 2
+        }
+      },
+      {
+        "sequence_id": "0000358",
+        "splits": [
+          "train",
+          "val"
+        ],
+        "counts_per_split": {
+          "train": 6,
+          "val": 1
+        }
+      }
+    ],
+    "near_duplicate_dhash_candidates": [
+      {
+        "sample_a": "train__9999945_00000_d_0000033",
+        "sample_b": "val__0000301_01001_d_0000161",
+        "dhash_distance": 3
+      },
+      {
+        "sample_a": "train__0000323_01801_d_0000641",
+        "sample_b": "val__0000323_02601_d_0000645",
+        "dhash_distance": 4
+      },
+      {
+        "sample_a": "train__9999951_00000_d_0000286",
+        "sample_b": "val__0000356_00589_d_0000632",
+        "dhash_distance": 4
+      },
+      {
+        "sample_a": "train__9999945_00000_d_0000033",
+        "sample_b": "val__0000356_01177_d_0000635",
+        "dhash_distance": 1
+      },
+      {
+        "sample_a": "train__9999945_00000_d_0000102",
+        "sample_b": "val__0000356_01177_d_0000635",
+        "dhash_distance": 4
+      },
+      {
+        "sample_a": "train__9999950_00000_d_0000012",
+        "sample_b": "val__0000356_01177_d_0000635",
+        "dhash_distance": 3
+      },
+      {
+        "sample_a": "train__9999951_00000_d_0000286",
+        "sample_b": "val__0000356_01177_d_0000635",
+        "dhash_distance": 4
+      },
+      {
+        "sample_a": "train__9999953_00000_d_0000180",
+        "sample_b": "val__0000356_01177_d_0000635",
+        "dhash_distance": 4
+      },
+      {
+        "sample_a": "train__9999960_00000_d_0000106",
+        "sample_b": "val__0000356_01177_d_0000635",
+        "dhash_distance": 4
+      },
+      {
+        "sample_a": "train__9999994_00000_d_0000022",
+        "sample_b": "val__0000356_01177_d_0000635",
+        "dhash_distance": 4
+      },
+      {
+        "sample_a": "train__9999994_00000_d_0000023",
+        "sample_b": "val__0000356_01177_d_0000635",
+        "dhash_distance": 3
+      },
+      {
+        "sample_a": "train__9999960_00000_d_0000136",
+        "sample_b": "val__0000356_01569_d_0000637",
+        "dhash_distance": 4
+      },
+      {
+        "sample_a": "train__0000109_00606_d_0000062",
+        "sample_b": "val__0000356_01961_d_0000639",
+        "dhash_distance": 4
+      },
+      {
+        "sample_a": "train__9999945_00000_d_0000091",
+        "sample_b": "val__0000356_01961_d_0000639",
+        "dhash_distance": 4
+      },
+      {
+        "sample_a": "train__9999960_00000_d_0000136",
+        "sample_b": "val__0000356_01961_d_0000639",
+        "dhash_distance": 1
+      },
+      {
+        "sample_a": "train__9999994_00000_d_0000022",
+        "sample_b": "val__0000356_02745_d_0000643",
+        "dhash_distance": 4
+      },
+      {
+        "sample_a": "train__0000357_00981_d_0000661",
+        "sample_b": "val__0000356_02941_d_0000644",
+        "dhash_distance": 4
+      },
+      {
+        "sample_a": "train__0000357_04509_d_0000679",
+        "sample_b": "val__0000356_02941_d_0000644",
+        "dhash_distance": 4
+      },
+      {
+        "sample_a": "train__9999945_00000_d_0000033",
+        "sample_b": "val__0000356_02941_d_0000644",
+        "dhash_distance": 3
+      },
+      {
+        "sample_a": "train__9999950_00000_d_0000012",
+        "sample_b": "val__0000356_02941_d_0000644",
+        "dhash_distance": 3
+      },
+      {
+        "sample_a": "train__9999951_00000_d_0000286",
+        "sample_b": "val__0000356_02941_d_0000644",
+        "dhash_distance": 4
+      },
+      {
+        "sample_a": "train__9999994_00000_d_0000022",
+        "sample_b": "val__0000356_02941_d_0000644",
+        "dhash_distance": 4
+      },
+      {
+        "sample_a": "train__9999994_00000_d_0000023",
+        "sample_b": "val__0000356_02941_d_0000644",
+        "dhash_distance": 3
+      },
+      {
+        "sample_a": "train__9999945_00000_d_0000102",
+        "sample_b": "val__0000356_04705_d_0000653",
+        "dhash_distance": 4
+      },
+      {
+        "sample_a": "train__9999960_00000_d_0000136",
+        "sample_b": "val__0000356_04705_d_0000653",
+        "dhash_distance": 2
+      },
+      {
+        "sample_a": "train__9999945_00000_d_0000102",
+        "sample_b": "val__0000356_04901_d_0000654",
+        "dhash_distance": 3
+      },
+      {
+        "sample_a": "train__9999945_00000_d_0000091",
+        "sample_b": "val__0000356_05097_d_0000655",
+        "dhash_distance": 4
+      },
+      {
+        "sample_a": "train__9999960_00000_d_0000136",
+        "sample_b": "val__0000356_05097_d_0000655",
+        "dhash_distance": 3
+      },
+      {
+        "sample_a": "train__9999945_00000_d_0000033",
+        "sample_b": "test-dev__0000299_00000_d_0000088",
+        "dhash_distance": 2
+      },
+      {
+        "sample_a": "train__9999950_00000_d_0000012",
+        "sample_b": "test-dev__0000299_00000_d_0000088",
+        "dhash_distance": 4
+      },
+      {
+        "sample_a": "train__9999951_00000_d_0000286",
+        "sample_b": "test-dev__0000299_00000_d_0000088",
+        "dhash_distance": 3
+      },
+      {
+        "sample_a": "train__9999994_00000_d_0000023",
+        "sample_b": "test-dev__0000299_00000_d_0000088",
+        "dhash_distance": 4
+      },
+      {
+        "sample_a": "val__0000356_01177_d_0000635",
+        "sample_b": "test-dev__0000299_00000_d_0000088",
+        "dhash_distance": 3
+      },
+      {
+        "sample_a": "val__0000356_02941_d_0000644",
+        "sample_b": "test-dev__0000299_00000_d_0000088",
+        "dhash_distance": 3
+      }
+    ],
+    "near_duplicate_total_count": 34,
+    "dhash_threshold": 4
+  },
+  "issues_count_by_type": {
+    "non_positive_box": 3,
+    "trailing_comma_repaired": 1,
+    "cross_split_sequence_overlap": 24,
+    "near_duplicate_dhash": 34
+  }
+}

@@ -1,0 +1,7 @@
+slice,gt_support,matched,recall
+overall,38759,18452,0.47607
+small,26575,9148,0.344233
+non_small,12184,9304,0.763624
+occlusion_0_no,16810,9810,0.583581
+occlusion_1_partial,18863,7846,0.415947
+occlusion_2_heavy,3086,796,0.257939

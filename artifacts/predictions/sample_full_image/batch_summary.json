@@ -1,0 +1,17 @@
+{
+  "inference_mode": "full_image",
+  "total_inputs": 1,
+  "succeeded": 1,
+  "failed": 0,
+  "files": [
+    {
+      "input": "dataset/raw/VisDrone2019-DET-val/VisDrone2019-DET-val/images/0000001_02999_d_0000005.jpg",
+      "status": "ok",
+      "error": "",
+      "count": 60,
+      "json_output": "outputs/artifacts/predictions/sample_full_image/0000001_02999_d_0000005_predictions.json",
+      "eval_txt_output": "outputs/artifacts/predictions/sample_full_image/0000001_02999_d_0000005_eval.txt",
+      "overlay_output": "outputs/artifacts/predictions/sample_full_image/0000001_02999_d_0000005_overlay.png"
+    }
+  ]
+}

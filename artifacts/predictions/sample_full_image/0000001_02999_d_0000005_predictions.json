@@ -1,0 +1,1037 @@
+{
+  "input_path": "dataset/raw/VisDrone2019-DET-val/VisDrone2019-DET-val/images/0000001_02999_d_0000005.jpg",
+  "image_width": 1920,
+  "image_height": 1080,
+  "inference_mode": "full_image",
+  "is_tiled": false,
+  "count": 60,
+  "timing_ms": {
+    "tiling_ms": 0.0,
+    "forward_ms": 789.275,
+    "merge_ms": 0.554,
+    "total_ms": 789.83,
+    "num_tiles": 1.0
+  },
+  "boxes": [
+    {
+      "category_id": 4,
+      "category_name": "car",
+      "confidence": 0.876954,
+      "bbox_xyxy": [
+        949.5,
+        590.13,
+        1010.74,
+        683.02
+      ],
+      "bbox_ltwh": [
+        949.5,
+        590.13,
+        61.24,
+        92.89
+      ]
+    },
+    {
+      "category_id": 4,
+      "category_name": "car",
+      "confidence": 0.871437,
+      "bbox_xyxy": [
+        869.39,
+        569.98,
+        924.95,
+        664.68
+      ],
+      "bbox_ltwh": [
+        869.39,
+        569.98,
+        55.57,
+        94.69
+      ]
+    },
+    {
+      "category_id": 4,
+      "category_name": "car",
+      "confidence": 0.851843,
+      "bbox_xyxy": [
+        878.16,
+        705.4,
+        940.52,
+        813.83
+      ],
+      "bbox_ltwh": [
+        878.16,
+        705.4,
+        62.36,
+        108.43
+      ]
+    },
+    {
+      "category_id": 4,
+      "category_name": "car",
+      "confidence": 0.812092,
+      "bbox_xyxy": [
+        751.99,
+        325.62,
+        826.79,
+        377.98
+      ],
+      "bbox_ltwh": [
+        751.99,
+        325.62,
+        74.8,
+        52.35
+      ]
+    },
+    {
+      "category_id": 4,
+      "category_name": "car",
+      "confidence": 0.794279,
+      "bbox_xyxy": [
+        607.38,
+        364.36,
+        706.87,
+        412.94
+      ],
+      "bbox_ltwh": [
+        607.38,
+        364.36,
+        99.49,
+        48.58
+      ]
+    },
+    {
+      "category_id": 4,
+      "category_name": "car",
+      "confidence": 0.699483,
+      "bbox_xyxy": [
+        770.24,
+        291.03,
+        808.98,
+        329.61
+      ],
+      "bbox_ltwh": [
+        770.24,
+        291.03,
+        38.74,
+        38.59
+      ]
+    },
+    {
+      "category_id": 2,
+      "category_name": "people",
+      "confidence": 0.684523,
+      "bbox_xyxy": [
+        867.68,
+        407.06,
+        880.23,
+        431.62
+      ],
+      "bbox_ltwh": [
+        867.68,
+        407.06,
+        12.55,
+        24.56
+      ]
+    },
+    {
+      "category_id": 6,
+      "category_name": "truck",
+      "confidence": 0.667239,
+      "bbox_xyxy": [
+        619.12,
+        283.4,
+        742.56,
+        350.87
+      ],
+      "bbox_ltwh": [
+        619.12,
+        283.4,
+        123.43,
+        67.47
+      ]
+    },
+    {
+      "category_id": 4,
+      "category_name": "car",
+      "confidence": 0.655052,
+      "bbox_xyxy": [
+        783.52,
+        246.41,
+        820.82,
+        288.38
+      ],
+      "bbox_ltwh": [
+        783.52,
+        246.41,
+        37.3,
+        41.97
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.62723,
+      "bbox_xyxy": [
+        866.42,
+        262.31,
+        878.68,
+        288.01
+      ],
+      "bbox_ltwh": [
+        866.42,
+        262.31,
+        12.25,
+        25.7
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.604408,
+      "bbox_xyxy": [
+        973.86,
+        792.14,
+        996.71,
+        848.57
+      ],
+      "bbox_ltwh": [
+        973.86,
+        792.14,
+        22.85,
+        56.43
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.604109,
+      "bbox_xyxy": [
+        458.22,
+        522.75,
+        503.63,
+        551.52
+      ],
+      "bbox_ltwh": [
+        458.22,
+        522.75,
+        45.41,
+        28.78
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.5426,
+      "bbox_xyxy": [
+        446.7,
+        563.45,
+        500.31,
+        592.97
+      ],
+      "bbox_ltwh": [
+        446.7,
+        563.45,
+        53.61,
+        29.52
+      ]
+    },
+    {
+      "category_id": 4,
+      "category_name": "car",
+      "confidence": 0.524103,
+      "bbox_xyxy": [
+        675.97,
+        258.96,
+        724.08,
+        296.63
+      ],
+      "bbox_ltwh": [
+        675.97,
+        258.96,
+        48.11,
+        37.67
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.499304,
+      "bbox_xyxy": [
+        865.61,
+        329.76,
+        877.18,
+        360.01
+      ],
+      "bbox_ltwh": [
+        865.61,
+        329.76,
+        11.56,
+        30.25
+      ]
+    },
+    {
+      "category_id": 5,
+      "category_name": "van",
+      "confidence": 0.498774,
+      "bbox_xyxy": [
+        707.64,
+        344.77,
+        797.0,
+        405.17
+      ],
+      "bbox_ltwh": [
+        707.64,
+        344.77,
+        89.36,
+        60.4
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.491985,
+      "bbox_xyxy": [
+        867.17,
+        413.19,
+        881.88,
+        446.31
+      ],
+      "bbox_ltwh": [
+        867.17,
+        413.19,
+        14.71,
+        33.11
+      ]
+    },
+    {
+      "category_id": 4,
+      "category_name": "car",
+      "confidence": 0.463834,
+      "bbox_xyxy": [
+        803.27,
+        20.95,
+        830.91,
+        49.88
+      ],
+      "bbox_ltwh": [
+        803.27,
+        20.95,
+        27.63,
+        28.93
+      ]
+    },
+    {
+      "category_id": 4,
+      "category_name": "car",
+      "confidence": 0.460945,
+      "bbox_xyxy": [
+        785.53,
+        186.38,
+        808.57,
+        221.48
+      ],
+      "bbox_ltwh": [
+        785.53,
+        186.38,
+        23.04,
+        35.1
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.452693,
+      "bbox_xyxy": [
+        844.02,
+        447.68,
+        860.56,
+        484.57
+      ],
+      "bbox_ltwh": [
+        844.02,
+        447.68,
+        16.54,
+        36.88
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.449913,
+      "bbox_xyxy": [
+        375.87,
+        755.76,
+        419.49,
+        792.24
+      ],
+      "bbox_ltwh": [
+        375.87,
+        755.76,
+        43.62,
+        36.48
+      ]
+    },
+    {
+      "category_id": 1,
+      "category_name": "pedestrian",
+      "confidence": 0.442045,
+      "bbox_xyxy": [
+        581.79,
+        450.35,
+        597.69,
+        488.66
+      ],
+      "bbox_ltwh": [
+        581.79,
+        450.35,
+        15.9,
+        38.31
+      ]
+    },
+    {
+      "category_id": 1,
+      "category_name": "pedestrian",
+      "confidence": 0.41133,
+      "bbox_xyxy": [
+        636.09,
+        214.84,
+        648.49,
+        242.55
+      ],
+      "bbox_ltwh": [
+        636.09,
+        214.84,
+        12.4,
+        27.71
+      ]
+    },
+    {
+      "category_id": 4,
+      "category_name": "car",
+      "confidence": 0.410355,
+      "bbox_xyxy": [
+        590.81,
+        89.37,
+        627.46,
+        109.49
+      ],
+      "bbox_ltwh": [
+        590.81,
+        89.37,
+        36.65,
+        20.13
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.400979,
+      "bbox_xyxy": [
+        583.8,
+        764.84,
+        608.99,
+        803.47
+      ],
+      "bbox_ltwh": [
+        583.8,
+        764.84,
+        25.19,
+        38.63
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.399062,
+      "bbox_xyxy": [
+        488.74,
+        454.61,
+        532.24,
+        482.43
+      ],
+      "bbox_ltwh": [
+        488.74,
+        454.61,
+        43.5,
+        27.82
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.396575,
+      "bbox_xyxy": [
+        658.18,
+        468.86,
+        700.68,
+        494.51
+      ],
+      "bbox_ltwh": [
+        658.18,
+        468.86,
+        42.51,
+        25.64
+      ]
+    },
+    {
+      "category_id": 4,
+      "category_name": "car",
+      "confidence": 0.365775,
+      "bbox_xyxy": [
+        802.81,
+        40.93,
+        829.68,
+        59.99
+      ],
+      "bbox_ltwh": [
+        802.81,
+        40.93,
+        26.88,
+        19.06
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.363535,
+      "bbox_xyxy": [
+        448.86,
+        542.27,
+        500.95,
+        572.75
+      ],
+      "bbox_ltwh": [
+        448.86,
+        542.27,
+        52.09,
+        30.48
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.36311,
+      "bbox_xyxy": [
+        659.58,
+        461.88,
+        703.79,
+        488.6
+      ],
+      "bbox_ltwh": [
+        659.58,
+        461.88,
+        44.21,
+        26.71
+      ]
+    },
+    {
+      "category_id": 4,
+      "category_name": "car",
+      "confidence": 0.361701,
+      "bbox_xyxy": [
+        695.77,
+        119.63,
+        764.28,
+        143.92
+      ],
+      "bbox_ltwh": [
+        695.77,
+        119.63,
+        68.51,
+        24.29
+      ]
+    },
+    {
+      "category_id": 2,
+      "category_name": "people",
+      "confidence": 0.353451,
+      "bbox_xyxy": [
+        937.48,
+        239.96,
+        948.62,
+        266.45
+      ],
+      "bbox_ltwh": [
+        937.48,
+        239.96,
+        11.14,
+        26.49
+      ]
+    },
+    {
+      "category_id": 2,
+      "category_name": "people",
+      "confidence": 0.345484,
+      "bbox_xyxy": [
+        866.42,
+        320.88,
+        877.51,
+        353.72
+      ],
+      "bbox_ltwh": [
+        866.42,
+        320.88,
+        11.09,
+        32.84
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.339228,
+      "bbox_xyxy": [
+        657.36,
+        485.64,
+        696.72,
+        511.54
+      ],
+      "bbox_ltwh": [
+        657.36,
+        485.64,
+        39.35,
+        25.9
+      ]
+    },
+    {
+      "category_id": 4,
+      "category_name": "car",
+      "confidence": 0.338879,
+      "bbox_xyxy": [
+        801.6,
+        63.08,
+        828.57,
+        84.08
+      ],
+      "bbox_ltwh": [
+        801.6,
+        63.08,
+        26.96,
+        20.99
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.337552,
+      "bbox_xyxy": [
+        881.76,
+        220.62,
+        892.51,
+        243.8
+      ],
+      "bbox_ltwh": [
+        881.76,
+        220.62,
+        10.76,
+        23.18
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.337414,
+      "bbox_xyxy": [
+        653.78,
+        591.96,
+        706.25,
+        619.14
+      ],
+      "bbox_ltwh": [
+        653.78,
+        591.96,
+        52.47,
+        27.19
+      ]
+    },
+    {
+      "category_id": 1,
+      "category_name": "pedestrian",
+      "confidence": 0.334901,
+      "bbox_xyxy": [
+        480.1,
+        346.79,
+        492.93,
+        379.87
+      ],
+      "bbox_ltwh": [
+        480.1,
+        346.79,
+        12.83,
+        33.08
+      ]
+    },
+    {
+      "category_id": 4,
+      "category_name": "car",
+      "confidence": 0.329235,
+      "bbox_xyxy": [
+        584.57,
+        81.61,
+        619.97,
+        107.71
+      ],
+      "bbox_ltwh": [
+        584.57,
+        81.61,
+        35.4,
+        26.1
+      ]
+    },
+    {
+      "category_id": 4,
+      "category_name": "car",
+      "confidence": 0.323929,
+      "bbox_xyxy": [
+        693.75,
+        124.06,
+        761.63,
+        151.75
+      ],
+      "bbox_ltwh": [
+        693.75,
+        124.06,
+        67.88,
+        27.7
+      ]
+    },
+    {
+      "category_id": 2,
+      "category_name": "people",
+      "confidence": 0.31952,
+      "bbox_xyxy": [
+        865.2,
+        311.99,
+        876.81,
+        342.84
+      ],
+      "bbox_ltwh": [
+        865.2,
+        311.99,
+        11.61,
+        30.85
+      ]
+    },
+    {
+      "category_id": 2,
+      "category_name": "people",
+      "confidence": 0.317075,
+      "bbox_xyxy": [
+        862.66,
+        192.0,
+        876.08,
+        219.91
+      ],
+      "bbox_ltwh": [
+        862.66,
+        192.0,
+        13.41,
+        27.91
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.315006,
+      "bbox_xyxy": [
+        862.66,
+        220.27,
+        876.09,
+        240.05
+      ],
+      "bbox_ltwh": [
+        862.66,
+        220.27,
+        13.43,
+        19.78
+      ]
+    },
+    {
+      "category_id": 2,
+      "category_name": "people",
+      "confidence": 0.311647,
+      "bbox_xyxy": [
+        971.83,
+        790.94,
+        997.81,
+        843.57
+      ],
+      "bbox_ltwh": [
+        971.83,
+        790.94,
+        25.98,
+        52.63
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.309416,
+      "bbox_xyxy": [
+        690.52,
+        434.03,
+        734.8,
+        460.89
+      ],
+      "bbox_ltwh": [
+        690.52,
+        434.03,
+        44.28,
+        26.87
+      ]
+    },
+    {
+      "category_id": 4,
+      "category_name": "car",
+      "confidence": 0.307575,
+      "bbox_xyxy": [
+        707.14,
+        343.91,
+        800.18,
+        405.82
+      ],
+      "bbox_ltwh": [
+        707.14,
+        343.91,
+        93.04,
+        61.9
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.30288,
+      "bbox_xyxy": [
+        547.24,
+        447.64,
+        573.89,
+        471.36
+      ],
+      "bbox_ltwh": [
+        547.24,
+        447.64,
+        26.65,
+        23.71
+      ]
+    },
+    {
+      "category_id": 1,
+      "category_name": "pedestrian",
+      "confidence": 0.293164,
+      "bbox_xyxy": [
+        612.0,
+        216.14,
+        630.77,
+        245.52
+      ],
+      "bbox_ltwh": [
+        612.0,
+        216.14,
+        18.77,
+        29.38
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.279287,
+      "bbox_xyxy": [
+        657.23,
+        730.41,
+        679.51,
+        770.69
+      ],
+      "bbox_ltwh": [
+        657.23,
+        730.41,
+        22.28,
+        40.28
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.277561,
+      "bbox_xyxy": [
+        798.71,
+        513.94,
+        820.39,
+        557.59
+      ],
+      "bbox_ltwh": [
+        798.71,
+        513.94,
+        21.67,
+        43.65
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.27094,
+      "bbox_xyxy": [
+        564.79,
+        716.95,
+        623.34,
+        752.16
+      ],
+      "bbox_ltwh": [
+        564.79,
+        716.95,
+        58.55,
+        35.21
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.270428,
+      "bbox_xyxy": [
+        609.38,
+        767.23,
+        631.41,
+        810.91
+      ],
+      "bbox_ltwh": [
+        609.38,
+        767.23,
+        22.02,
+        43.68
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.268805,
+      "bbox_xyxy": [
+        424.8,
+        939.69,
+        462.75,
+        969.13
+      ],
+      "bbox_ltwh": [
+        424.8,
+        939.69,
+        37.95,
+        29.43
+      ]
+    },
+    {
+      "category_id": 2,
+      "category_name": "people",
+      "confidence": 0.268648,
+      "bbox_xyxy": [
+        861.42,
+        202.8,
+        876.01,
+        225.84
+      ],
+      "bbox_ltwh": [
+        861.42,
+        202.8,
+        14.59,
+        23.04
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.264474,
+      "bbox_xyxy": [
+        937.97,
+        250.58,
+        948.68,
+        277.31
+      ],
+      "bbox_ltwh": [
+        937.97,
+        250.58,
+        10.72,
+        26.72
+      ]
+    },
+    {
+      "category_id": 2,
+      "category_name": "people",
+      "confidence": 0.263348,
+      "bbox_xyxy": [
+        866.4,
+        254.25,
+        878.1,
+        281.42
+      ],
+      "bbox_ltwh": [
+        866.4,
+        254.25,
+        11.71,
+        27.17
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.26127,
+      "bbox_xyxy": [
+        851.87,
+        131.6,
+        861.66,
+        149.38
+      ],
+      "bbox_ltwh": [
+        851.87,
+        131.6,
+        9.79,
+        17.78
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.260831,
+      "bbox_xyxy": [
+        565.91,
+        764.32,
+        603.6,
+        804.0
+      ],
+      "bbox_ltwh": [
+        565.91,
+        764.32,
+        37.69,
+        39.69
+      ]
+    },
+    {
+      "category_id": 4,
+      "category_name": "car",
+      "confidence": 0.255562,
+      "bbox_xyxy": [
+        645.88,
+        272.85,
+        724.71,
+        310.0
+      ],
+      "bbox_ltwh": [
+        645.88,
+        272.85,
+        78.84,
+        37.15
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "motor",
+      "confidence": 0.250412,
+      "bbox_xyxy": [
+        597.03,
+        510.4,
+        652.72,
+        539.28
+      ],
+      "bbox_ltwh": [
+        597.03,
+        510.4,
+        55.68,
+        28.89
+      ]
+    }
+  ]
+}

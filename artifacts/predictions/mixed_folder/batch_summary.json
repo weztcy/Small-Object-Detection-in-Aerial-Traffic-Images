@@ -1,0 +1,29 @@
+{
+  "inference_mode": "tile_640_ov20_nms50",
+  "total_inputs": 3,
+  "succeeded": 1,
+  "failed": 2,
+  "files": [
+    {
+      "input": "outputs/artifacts/predictions/_test_mixed_input/corrupt_02.jpg",
+      "status": "error_corrupt_image",
+      "error": "Unable to decode image: outputs/artifacts/predictions/_test_mixed_input/corrupt_02.jpg",
+      "json_output": null
+    },
+    {
+      "input": "outputs/artifacts/predictions/_test_mixed_input/unsupported_03.txt",
+      "status": "error_unsupported_format",
+      "error": "Unsupported file extension: .txt",
+      "json_output": null
+    },
+    {
+      "input": "outputs/artifacts/predictions/_test_mixed_input/valid_01.jpg",
+      "status": "ok",
+      "error": "",
+      "count": 110,
+      "json_output": "outputs/artifacts/predictions/mixed_folder/valid_01_predictions.json",
+      "eval_txt_output": "outputs/artifacts/predictions/mixed_folder/valid_01_eval.txt",
+      "overlay_output": "outputs/artifacts/predictions/mixed_folder/valid_01_overlay.png"
+    }
+  ]
+}

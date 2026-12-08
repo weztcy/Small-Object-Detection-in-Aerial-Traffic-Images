@@ -1,0 +1,124 @@
+{
+  "run_id": "baseline-01",
+  "checkpoint_path": "outputs/artifacts/runs/baseline-01/weights/best.pt",
+  "evaluator": "visdrone_det_compatible",
+  "ap_50_95": 0.246891,
+  "ap_50": 0.431175,
+  "total_gt": 38759,
+  "total_images": 548,
+  "max_det_per_image": 500,
+  "operating_point": {
+    "conf": 0.25,
+    "iou": 0.5
+  },
+  "per_class": {
+    "pedestrian": {
+      "category_id": 1,
+      "gt_count": 8844,
+      "pred_count": 58341,
+      "ap_50_95": 0.253037,
+      "ap_50": 0.569753
+    },
+    "people": {
+      "category_id": 2,
+      "gt_count": 5125,
+      "pred_count": 19000,
+      "ap_50_95": 0.137414,
+      "ap_50": 0.381119
+    },
+    "bicycle": {
+      "category_id": 3,
+      "gt_count": 1287,
+      "pred_count": 39849,
+      "ap_50_95": 0.082838,
+      "ap_50": 0.190647
+    },
+    "car": {
+      "category_id": 4,
+      "gt_count": 14064,
+      "pred_count": 73162,
+      "ap_50_95": 0.574533,
+      "ap_50": 0.83551
+    },
+    "van": {
+      "category_id": 5,
+      "gt_count": 1975,
+      "pred_count": 6742,
+      "ap_50_95": 0.314079,
+      "ap_50": 0.445323
+    },
+    "truck": {
+      "category_id": 6,
+      "gt_count": 750,
+      "pred_count": 8310,
+      "ap_50_95": 0.238354,
+      "ap_50": 0.367335
+    },
+    "tricycle": {
+      "category_id": 7,
+      "gt_count": 1045,
+      "pred_count": 7074,
+      "ap_50_95": 0.155413,
+      "ap_50": 0.291804
+    },
+    "awning-tricycle": {
+      "category_id": 8,
+      "gt_count": 532,
+      "pred_count": 2386,
+      "ap_50_95": 0.081563,
+      "ap_50": 0.137545
+    },
+    "bus": {
+      "category_id": 9,
+      "gt_count": 251,
+      "pred_count": 1527,
+      "ap_50_95": 0.417912,
+      "ap_50": 0.5911
+    },
+    "motor": {
+      "category_id": 10,
+      "gt_count": 4886,
+      "pred_count": 34962,
+      "ap_50_95": 0.213765,
+      "ap_50": 0.50161
+    }
+  },
+  "slices": {
+    "overall": {
+      "gt_support": 38759,
+      "matched": 23376,
+      "recall": 0.603112
+    },
+    "small": {
+      "gt_support": 26575,
+      "matched": 13647,
+      "recall": 0.513528
+    },
+    "non_small": {
+      "gt_support": 12184,
+      "matched": 9729,
+      "recall": 0.798506
+    },
+    "occlusion_0_no": {
+      "gt_support": 16810,
+      "matched": 11922,
+      "recall": 0.709221
+    },
+    "occlusion_1_partial": {
+      "gt_support": 18863,
+      "matched": 10280,
+      "recall": 0.544982
+    },
+    "occlusion_2_heavy": {
+      "gt_support": 3086,
+      "matched": 1174,
+      "recall": 0.380428
+    },
+    "operating_counts": {
+      "tp": 23376,
+      "fp": 13432,
+      "ignored_preds": 2231,
+      "precision": 0.635079
+    }
+  }
+}
